@@ -1,0 +1,285 @@
+> 🎯 **이번 장 목표**
+>
+> - 앱을 껐다 켜도 데이터가 남도록 **Room 데이터베이스**에 저장한다.
+> - Entity, DAO, Database 세 부품의 역할을 이해한다.
+> - `Flow` 로 데이터가 바뀌면 화면이 자동으로 갱신되게 만든다.
+> - 코루틴(`viewModelScope.launch`)으로 저장 작업을 한다.
+
+> 📝 **실전 연결**
+>
+> 메모장, 가계부, 일기, 운동 기록, 단어장… **"내 폰에 저장"** 이 필요한 앱은 모두 이 구조예요.
+
+
+## 완성 화면
+
+![할 일 앱](https://raw.githubusercontent.com/nabilera1/AndroidAppForBeginners/main/docs/images/png/phone-todo.png)
+
+## Room의 세 부품
+
+![Room 구조](https://raw.githubusercontent.com/nabilera1/AndroidAppForBeginners/main/docs/images/png/room-arch.png)
+
+| 부품 | 비유 | 코드 |
+|---|---|---|
+| **Entity** | 표의 한 줄 모양 (열 이름) | `@Entity data class Todo` |
+| **DAO** | 표를 다루는 직원 (넣기·찾기·지우기) | `@Dao interface TodoDao` |
+| **Database** | 표들이 들어 있는 파일 | `@Database abstract class AppDatabase` |
+
+## 따라 만들기
+
+### 1단계: 라이브러리 추가
+
+Room은 코드를 **자동 생성**하는 도구(KSP)가 필요해요.
+
+📄 `gradle/libs.versions.toml`
+
+```toml
+[versions]
+room = "2.8.5"
+ksp = "2.3.16"
+lifecycle = "2.11.1"
+
+[libraries]
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle" }
+
+[plugins]
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+```
+
+📄 `build.gradle.kts (Project)`
+
+```kotlin
+plugins {
+    // ...기존 줄 유지
+    alias(libs.plugins.ksp) apply false
+}
+```
+
+📄 `app/build.gradle.kts`
+
+```kotlin
+plugins {
+    // ...기존 줄 유지
+    alias(libs.plugins.ksp)
+}
+
+dependencies {
+    // ...기존 줄 유지
+    implementation(libs.androidx.room.runtime)
+    implementation(libs.androidx.room.ktx)
+    ksp(libs.androidx.room.compiler)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.lifecycle.runtime.compose)
+}
+```
+
+> ⚠️ **KSP 버전 오류가 나면**
+>
+> Sync 중 KSP 관련 오류가 나면 <https://github.com/google/ksp/releases> 에서 최신 버전 번호를 확인해 `ksp = "..."` 를 바꿔 주세요.
+
+
+### 2단계: Entity (표의 모양)
+
+📄 `data/Todo.kt`
+
+```kotlin
+@Entity(tableName = "todo")
+data class Todo(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,   // 번호는 자동으로 1, 2, 3...
+    val title: String,
+    val isDone: Boolean = false
+)
+```
+
+### 3단계: DAO (표를 다루는 방법)
+
+📄 `data/TodoDao.kt`
+
+```kotlin
+@Dao
+interface TodoDao {
+    @Query("SELECT * FROM todo ORDER BY isDone ASC, id DESC")  // 안 한 일 먼저, 최신 순
+    fun getAll(): Flow<List<Todo>>
+
+    @Insert
+    suspend fun insert(todo: Todo)
+
+    @Update
+    suspend fun update(todo: Todo)
+
+    @Delete
+    suspend fun delete(todo: Todo)
+}
+```
+
+1. `Flow` 는 **계속 흘러오는 데이터**예요. 표가 바뀔 때마다 새 목록이 자동으로 흘러와요. 그래서 저장 후 "목록 다시 불러오기"를 할 필요가 없어요!
+2. `suspend` 는 "시간이 걸릴 수 있는 작업"이라는 표시예요. 저장은 화면을 멈추지 않도록 **코루틴** 안에서 해야 해요.
+
+### 4단계: Database
+
+📄 `data/AppDatabase.kt`
+
+```kotlin
+@Database(entities = [Todo::class], version = 1)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun todoDao(): TodoDao
+
+    companion object {
+        @Volatile private var INSTANCE: AppDatabase? = null
+
+        // 앱 전체에서 데이터베이스를 딱 하나만 만들어 같이 쓰기 (싱글턴)
+        fun get(context: Context): AppDatabase =
+            INSTANCE ?: synchronized(this) {
+                Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "todo.db")
+                    .build()
+                    .also { INSTANCE = it }
+            }
+    }
+}
+```
+
+### 5단계: ViewModel
+
+📄 `TodoViewModel.kt`
+
+```kotlin
+class TodoViewModel(application: Application) : AndroidViewModel(application) {
+
+    private val dao = AppDatabase.get(application).todoDao()
+
+    // DB의 Flow → 화면이 구독할 StateFlow 로 변환
+    val todos: StateFlow<List<Todo>> = dao.getAll()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+
+    fun add(title: String) {
+        if (title.isBlank()) return
+        viewModelScope.launch { dao.insert(Todo(title = title.trim())) }
+    }
+
+    fun toggle(todo: Todo) {
+        viewModelScope.launch { dao.update(todo.copy(isDone = !todo.isDone)) }
+    }
+
+    fun delete(todo: Todo) {
+        viewModelScope.launch { dao.delete(todo) }
+    }
+}
+```
+
+> ℹ️ **코루틴과 viewModelScope**
+>
+> `viewModelScope.launch { }` 는 "**뒤에서** 이 작업을 해 줘, 화면은 멈추지 말고" 라는 뜻이에요. 화면(ViewModel)이 사라지면 하던 작업도 자동으로 정리돼서 안전해요.
+
+
+### 6단계: 화면
+
+📄 `TodoScreen.kt`
+
+```kotlin
+@Composable
+fun TodoScreen(modifier: Modifier = Modifier, viewModel: TodoViewModel = viewModel()) {
+    val todos by viewModel.todos.collectAsStateWithLifecycle()
+    var input by rememberSaveable { mutableStateOf("") }
+
+    Column(modifier.padding(16.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            OutlinedTextField(
+                value = input,
+                onValueChange = { input = it },
+                placeholder = { Text("새 할 일 입력") },
+                singleLine = true,
+                modifier = Modifier.weight(1f)
+            )
+            Spacer(Modifier.width(8.dp))
+            FilledIconButton(onClick = { viewModel.add(input); input = "" }) {
+                Text("+", fontSize = 22.sp)
+            }
+        }
+        Spacer(Modifier.height(16.dp))
+
+        if (todos.isEmpty()) {
+            Text("할 일이 없어요. 위에서 추가해 보세요! ✨", color = Color.Gray)
+        }
+
+        LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            items(todos, key = { it.id }) { todo ->
+                TodoItem(
+                    todo = todo,
+                    onToggle = { viewModel.toggle(todo) },
+                    onDelete = { viewModel.delete(todo) },
+                    modifier = Modifier.animateItem()        // 추가·삭제 시 부드러운 애니메이션
+                )
+            }
+        }
+    }
+}
+
+@Composable
+fun TodoItem(todo: Todo, onToggle: () -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
+    Card(modifier.fillMaxWidth()) {
+        Row(Modifier.padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            Checkbox(checked = todo.isDone, onCheckedChange = { onToggle() })
+            Text(
+                text = todo.title,
+                modifier = Modifier.weight(1f),
+                color = if (todo.isDone) Color.Gray else Color.Unspecified,
+                textDecoration = if (todo.isDone) TextDecoration.LineThrough else null
+            )
+            IconButton(onClick = onDelete) { Text("🗑️") }
+        }
+    }
+}
+```
+
+`setContent` 의 Scaffold 안에서 `TodoScreen(Modifier.padding(innerPadding))` 을 부르세요.
+
+### 7단계: 진짜 저장되는지 확인
+
+1. 할 일을 3개 추가하고 하나를 체크하세요.
+2. 에뮬레이터에서 앱을 **완전히 종료**(최근 앱 목록에서 위로 밀기)하세요.
+3. 다시 실행! 목록이 그대로 있으면 성공 🎉
+
+> 💡 **데이터베이스 안을 들여다보기: App Inspection**
+>
+> 앱 실행 중 아래쪽 **App Inspection ▸ Database Inspector** 를 열면 `todo` 표를 엑셀처럼 볼 수 있어요. 직접 SQL을 실행해 볼 수도 있어요.
+
+
+## 데이터가 흐르는 길
+
+```mermaid
+sequenceDiagram
+    participant UI as TodoScreen
+    participant VM as TodoViewModel
+    participant DB as Room (todo.db)
+    UI->>VM: add("우유 사기")
+    VM->>DB: insert (코루틴)
+    DB-->>VM: Flow: 새 목록 자동 전달
+    VM-->>UI: StateFlow 갱신 → 재구성
+```
+
+## 실전 팁
+
+- **Entity를 바꾸면** (예: `priority` 열 추가) `version` 을 2로 올려야 해요. 공부할 때는 앱을 지우고 다시 설치하는 것이 가장 쉬워요. 출시한 앱은 **Migration** 을 작성해야 사용자 데이터가 지켜져요.
+- 간단한 설정값(다크 모드 켜기, 마지막 로그인 이름)만 저장할 때는 Room 대신 **DataStore** 가 더 알맞아요.
+
+## 도전 과제
+
+1. 체크된 일만 한 번에 지우는 **"완료 항목 지우기"** 버튼을 만들어 보세요. (힌트: DAO에 `@Query("DELETE FROM todo WHERE isDone = 1") suspend fun clearDone()`)
+2. 할 일 개수와 완료 개수를 위쪽에 `"3개 중 1개 완료"` 로 보여 주세요.
+3. 12장 내비게이션을 이용해 할 일을 누르면 **수정 화면**으로 가게 만들어 보세요.
+
+## 확인 문제
+
+1. Room의 세 부품 이름은?
+2. DAO 함수가 `Flow<List<Todo>>` 를 돌려줄 때 좋은 점은?
+
+> ✅ **정답 보기**
+>
+> 1. Entity, DAO, Database
+> 2. 표가 바뀔 때마다 새 목록이 자동으로 전달되어 화면이 저절로 갱신된다
+
+
+👉 [15. [실습 8] 인터넷으로 날씨 가져오기](https://wikidocs.net/519910)

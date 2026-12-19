@@ -15,7 +15,7 @@ import os
 import re
 import sys
 
-SITE = "https://nabilera1.github.io/AndroidAppForBeginners/images/png/"
+SITE = "https://raw.githubusercontent.com/nabilera1/AndroidAppForBeginners/main/docs/images/png/"
 ICON = {"tip": "💡", "info": "ℹ️", "note": "📝", "warning": "⚠️", "danger": "🚨", "success": "✅",
         "example": "📄", "abstract": "📋", "question": "❓"}
 LABEL = {"tip": "팁", "info": "알아 두기", "note": "참고", "warning": "주의", "danger": "위험",
@@ -108,7 +108,8 @@ def convert(text, links):
         if target in links:
             return f"[{label}](https://wikidocs.net/{links[target]})"
         return f"[{label}](https://nabilera1.github.io/AndroidAppForBeginners/{target[:-3]}/{anchor})"
-    text = re.sub(r"\[([^\]]+)\]\(([\w-]+\.md)(#[^)]*)?\)", link, text)
+    text = re.sub(r"\[((?:[^\[\]]|\[[^\]]*\])+)\]\(([\w-]+\.md)(#[^)]*)?\)", link, text)
+    text = text.replace(" (펼쳐 보기)", "")
     # 첫 줄 제목은 위키독스 페이지 제목과 겹치므로 제거
     text = re.sub(r"^# .*\n+", "", text, count=1)
     return text.strip() + "\n"
