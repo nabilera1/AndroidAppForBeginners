@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img">
+<rect x="0" y="0" width="1000" height="470" rx="16" fill="#F8F9FA"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Navigation: 화면은 &#x27;주소(route)&#x27;로 찾아가요</text>
+<rect x="300" y="80" width="400" height="50" rx="12" fill="#F3E8FA" stroke="#8E44AD" stroke-width="2"/>
+<text x="500.0" y="105.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="16" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">NavHost  (화면을 바꿔 끼우는 액자)</text>
+<rect x="120" y="180" width="220" height="80" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="230.0" y="210.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Home</text>
+<text x="230.0" y="235.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">route = Home</text>
+<rect x="660" y="180" width="220" height="80" rx="12" fill="#E6F9EE" stroke="#0F9D58" stroke-width="2"/>
+<text x="770.0" y="210.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Detail</text>
+<text x="770.0" y="235.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">route = Detail(id = 3)</text>
+<defs><marker id="m61614531" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M342,205 L658,205" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m61614531)"/>
+<text x="500.0" y="193.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">navController.navigate(Detail(3))</text>
+<defs><marker id="m14784801" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4285F4"/></marker></defs>
+<path d="M658,240 L342,240" fill="none" stroke="#4285F4" stroke-width="2.5" marker-end="url(#m14784801)"/>
+<text x="500.0" y="258.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#4285F4" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">navController.popBackStack()  또는  ◀ 뒤로가기</text>
+<defs><marker id="m96484527" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8E44AD"/></marker></defs>
+<path d="M500,130 L230,178" fill="none" stroke="#8E44AD" stroke-width="2.5" marker-end="url(#m96484527)" stroke-dasharray="6 5"/>
+<defs><marker id="m33180562" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8E44AD"/></marker></defs>
+<path d="M500,130 L770,178" fill="none" stroke="#8E44AD" stroke-width="2.5" marker-end="url(#m33180562)" stroke-dasharray="6 5"/>
+<text x="500" y="300.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="16" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">백 스택(Back Stack): 지나온 화면을 접시처럼 쌓아 둠</text>
+<rect x="200" y="382" width="140" height="34" rx="6" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="270.0" y="399.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Home</text>
+<line x1="190" y1="424" x2="350" y2="424" stroke="#202124" stroke-width="3"/>
+<defs><marker id="m81185140" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6368"/></marker></defs>
+<path d="M360,400 L420,400" fill="none" stroke="#5F6368" stroke-width="2.5" marker-end="url(#m81185140)"/>
+<text x="390.0" y="388.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">이동</text>
+<rect x="430" y="382" width="140" height="34" rx="6" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="500.0" y="399.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Home</text>
+<rect x="430" y="344" width="140" height="34" rx="6" fill="#E6F9EE" stroke="#0F9D58" stroke-width="2"/>
+<text x="500.0" y="361.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Detail(3)</text>
+<line x1="420" y1="424" x2="580" y2="424" stroke="#202124" stroke-width="3"/>
+<defs><marker id="m89558350" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6368"/></marker></defs>
+<path d="M590,400 L650,400" fill="none" stroke="#5F6368" stroke-width="2.5" marker-end="url(#m89558350)"/>
+<text x="620.0" y="388.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">뒤로</text>
+<rect x="660" y="382" width="140" height="34" rx="6" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="730.0" y="399.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Home</text>
+<line x1="650" y1="424" x2="810" y2="424" stroke="#202124" stroke-width="3"/>
+</svg>

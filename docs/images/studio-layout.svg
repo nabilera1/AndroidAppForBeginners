@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img">
+<rect x="0" y="0" width="1000" height="560" rx="16" fill="#F8F9FA"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">안드로이드 스튜디오 화면 둘러보기</text>
+<rect x="40" y="70" width="920" height="450" rx="10" fill="#2B2D30"/>
+<rect x="40" y="70" width="920" height="40" rx="10" fill="#3C3F41"/>
+<text x="60" y="90.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#DFE1E5" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">MyFirstApp</text>
+<rect x="680" y="78" width="120" height="24" rx="6" fill="#4E5157" stroke="#4E5157" stroke-width="2"/>
+<text x="740.0" y="90.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="12" fill="#DFE1E5" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Pixel 9</text>
+<polygon points="820,80 820,100 837,90" fill="#3DDC84"/>
+<rect x="852" y="81" width="16" height="18" rx="3" fill="#E57373"/>
+<rect x="50" y="120" width="200" height="300" rx="6" fill="#313335"/>
+<text x="62" y="142.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#BBBBBB" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">app/</text>
+<text x="62" y="164.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#BBBBBB" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  kotlin+java/</text>
+<text x="62" y="186.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#BBBBBB" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    com.example.../</text>
+<text x="62" y="208.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#3DDC84" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">      MainActivity.kt</text>
+<text x="62" y="230.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#BBBBBB" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  res/</text>
+<text x="62" y="252.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#BBBBBB" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  manifests/</text>
+<text x="62" y="274.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#BBBBBB" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Gradle Scripts/</text>
+<text x="62" y="296.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#BBBBBB" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  build.gradle.kts</text>
+<rect x="260" y="120" width="420" height="300" rx="6" fill="#1E1F22"/>
+<text x="276" y="150.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="13" fill="#BBB529" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">@Composable</text>
+<text x="276" y="174.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="13" fill="#CC7832" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">fun Greeting(name: String) {</text>
+<text x="276" y="198.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="13" fill="#FFC66D" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    Text(</text>
+<text x="276" y="222.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="13" fill="#6A8759" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">        text = &quot;Hello $name!&quot;</text>
+<text x="276" y="246.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="13" fill="#A9B7C6" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    )</text>
+<text x="276" y="270.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="13" fill="#A9B7C6" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">}</text>
+<rect x="690" y="120" width="260" height="300" rx="6" fill="#313335"/>
+<rect x="755" y="140" width="130" height="250" rx="12" fill="#FBFDF8"/>
+<text x="820" y="180.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="12" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Hello Android!</text>
+<rect x="50" y="430" width="900" height="80" rx="6" fill="#1E1F22"/>
+<text x="64" y="450.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="12" fill="#DFE1E5" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Logcat   Build   Terminal</text>
+<text x="64" y="480.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="12" fill="#6A8759" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">D/MainActivity: 버튼이 눌렸어요!</text>
+<circle cx="150" cy="120" r="14" fill="#F9AB00"/>
+<text x="150" y="120.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">1</text>
+<circle cx="470" cy="120" r="14" fill="#F9AB00"/>
+<text x="470" y="120.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">2</text>
+<circle cx="820" cy="120" r="14" fill="#F9AB00"/>
+<text x="820" y="120.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">3</text>
+<circle cx="828" cy="72" r="14" fill="#F9AB00"/>
+<text x="828" y="72.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">4</text>
+<circle cx="510" cy="430" r="14" fill="#F9AB00"/>
+<text x="510" y="430.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">5</text>
+<text x="500" y="540.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">1 프로젝트 창: 파일 목록   2 편집기: 코드를 쓰는 곳   3 미리보기: 화면을 바로 확인   4 기기 선택 + ▶ 실행   5 Logcat: 앱이 남긴 메시지</text>
+</svg>

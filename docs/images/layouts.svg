@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img">
+<rect x="0" y="0" width="1000" height="380" rx="16" fill="#FFFFFF"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">기본 레이아웃 3총사</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Column은 세로로, Row는 가로로, Box는 겹쳐서 쌓아요</text>
+<rect x="40" y="90" width="280" height="230" rx="12" fill="#F1F3F4" stroke="#4285F4" stroke-width="2.5"/>
+<text x="180" y="345.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#4285F4" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Column  (세로 쌓기)</text>
+<rect x="360" y="90" width="280" height="230" rx="12" fill="#F1F3F4" stroke="#F9AB00" stroke-width="2.5"/>
+<text x="500" y="345.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#F9AB00" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Row  (가로 나열)</text>
+<rect x="680" y="90" width="280" height="230" rx="12" fill="#F1F3F4" stroke="#0F9D58" stroke-width="2.5"/>
+<text x="820" y="345.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Box  (겹쳐 쌓기)</text>
+<rect x="110" y="110" width="140" height="54" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="180.0" y="137.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A</text>
+<rect x="110" y="178" width="140" height="54" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="180.0" y="205.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B</text>
+<rect x="110" y="246" width="140" height="54" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="180.0" y="273.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">C</text>
+<rect x="380" y="175" width="70" height="70" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="415.0" y="210.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A</text>
+<rect x="465" y="175" width="70" height="70" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="500.0" y="210.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B</text>
+<rect x="550" y="175" width="70" height="70" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="585.0" y="210.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">C</text>
+<rect x="710" y="110" width="220" height="190" rx="12" fill="#CDEFD9" stroke="#0F9D58" stroke-width="2"/>
+<text x="820" y="135.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">A (배경 사진)</text>
+<rect x="745" y="170" width="150" height="90" rx="12" fill="#FFFFFF" stroke="#0F9D58" stroke-width="2"/>
+<text x="820" y="200.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">B (카드)</text>
+<rect x="860" y="235" width="60" height="50" rx="12" fill="#3DDC84" stroke="#0F9D58" stroke-width="2"/>
+<text x="890.0" y="260.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">C</text>
+</svg>

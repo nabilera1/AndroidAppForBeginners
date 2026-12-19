@@ -1,0 +1,7 @@
+.md-typeset img[src*="images/"] { display:block; margin:1.2em auto; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,.08); }
+.md-typeset img[src*="phone-"] { max-width:300px; }
+.goal-box { border-left:6px solid #3DDC84; background:#E6F9EE; padding:.8em 1.2em; border-radius:8px; }
+[data-md-color-scheme="slate"] .goal-box { background:#173826; }
+.md-typeset h2 { border-bottom:2px solid #3DDC8455; padding-bottom:.2em; }
+.app-gallery p { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; align-items:flex-end; }
+.md-typeset .app-gallery img { display:inline-block; margin:0; height:300px; width:auto; }

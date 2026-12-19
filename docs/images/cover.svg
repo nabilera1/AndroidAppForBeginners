@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img">
+<rect x="0" y="0" width="1000" height="420" rx="16" fill="#0B3D2E"/>
+<circle cx="860" cy="80" r="160" fill="#14553F"/><circle cx="120" cy="400" r="140" fill="#14553F"/>
+<path d="M680,230 A90,90 0 0 1 860,230 Z" fill="#3DDC84"/>
+<circle cx="730" cy="190" r="9" fill="#0B3D2E"/><circle cx="810" cy="190" r="9" fill="#0B3D2E"/>
+<line x1="715" y1="125" x2="695" y2="90" stroke="#3DDC84" stroke-width="8" stroke-linecap="round"/>
+<line x1="825" y1="125" x2="845" y2="90" stroke="#3DDC84" stroke-width="8" stroke-linecap="round"/>
+<rect x="680" y="242" width="180" height="110" rx="18" fill="#3DDC84"/>
+<text x="770" y="297.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="46" fill="#0B3D2E" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">{ }</text>
+<text x="60" y="120.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="30" fill="#3DDC84" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">왕초보를 위한</text>
+<text x="60" y="180.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="44" fill="#FFFFFF" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">안드로이드 스튜디오로</text>
+<text x="60" y="240.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="44" fill="#FFFFFF" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">나만의 앱 만들기</text>
+<text x="60" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" fill="#A8E6C1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Kotlin + Jetpack Compose  ·  설치부터 실전 앱 8개, 배포까지</text>
+<rect x="60" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="92.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">카운터</text>
+<rect x="132" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="164.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">명함</text>
+<rect x="204" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="236.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">팁 계산기</text>
+<rect x="276" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="308.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">여행지 목록</text>
+<rect x="348" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="380.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">화면 이동</text>
+<rect x="420" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="452.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">퀴즈</text>
+<rect x="492" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="524.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">할 일</text>
+<rect x="564" y="340" width="64" height="30" rx="15" fill="#14553F" stroke="#3DDC84" stroke-width="1.5"/>
+<text x="596.0" y="355.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">날씨</text>
+</svg>

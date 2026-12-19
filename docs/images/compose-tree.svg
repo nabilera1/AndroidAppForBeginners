@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img">
+<rect x="0" y="0" width="1000" height="430" rx="16" fill="#FFFFFF"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Compose 화면 = 작은 블록(@Composable 함수)을 조립한 나무</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">함수가 함수를 부르면 화면에서는 상자 안에 상자가 들어가요</text>
+<rect x="30" y="90" width="380" height="245" rx="10" fill="#263238"/>
+<text x="44" y="114.8" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">@Composable</text>
+<text x="44" y="136.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">fun ProfileScreen() {</text>
+<text x="44" y="158.2" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#80CBC4" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    Column {</text>
+<text x="44" y="179.9" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#FFD54F" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">        Text(&quot;안녕하세요&quot;)</text>
+<text x="44" y="201.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#FFD54F" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">        Text(&quot;저는 민지예요&quot;)</text>
+<text x="44" y="223.3" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#F48FB1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">        Button(onClick = { }) {</text>
+<text x="44" y="245.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#FFD54F" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">            Text(&quot;팔로우&quot;)</text>
+<text x="44" y="266.8" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">        }</text>
+<text x="44" y="288.4" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    }</text>
+<text x="44" y="310.1" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">}</text>
+<rect x="560" y="90" width="160" height="44" rx="12" fill="#F3E8FA" stroke="#8E44AD" stroke-width="2"/>
+<text x="640.0" y="112.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ProfileScreen</text>
+<rect x="560" y="170" width="160" height="44" rx="12" fill="#E6F9EE" stroke="#0F9D58" stroke-width="2"/>
+<text x="640.0" y="192.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Column</text>
+<defs><marker id="m31482587" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6368"/></marker></defs>
+<path d="M640,134 L640,168" fill="none" stroke="#5F6368" stroke-width="2.5" marker-end="url(#m31482587)"/>
+<rect x="450" y="260" width="110" height="44" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="505.0" y="282.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Text</text>
+<defs><marker id="m63397552" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6368"/></marker></defs>
+<path d="M640,214 L505,258" fill="none" stroke="#5F6368" stroke-width="2.5" marker-end="url(#m63397552)"/>
+<rect x="590" y="260" width="110" height="44" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="645.0" y="282.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Text</text>
+<defs><marker id="m39128740" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6368"/></marker></defs>
+<path d="M640,214 L645,258" fill="none" stroke="#5F6368" stroke-width="2.5" marker-end="url(#m39128740)"/>
+<rect x="730" y="260" width="110" height="44" rx="12" fill="#FCE8E6" stroke="#EA4335" stroke-width="2"/>
+<text x="785.0" y="282.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Button</text>
+<defs><marker id="m41154994" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6368"/></marker></defs>
+<path d="M640,214 L785,258" fill="none" stroke="#5F6368" stroke-width="2.5" marker-end="url(#m41154994)"/>
+<rect x="730" y="345" width="110" height="44" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="785.0" y="367.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Text</text>
+<defs><marker id="m36824176" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6368"/></marker></defs>
+<path d="M785,304 L785,343" fill="none" stroke="#5F6368" stroke-width="2.5" marker-end="url(#m36824176)"/>
+<rect x="870" y="90" width="110" height="220" rx="28" fill="#2B2B2E"/>
+<rect x="880" y="104" width="90" height="192" rx="18" fill="#FBFDF8"/>
+<circle cx="925.0" cy="114" r="4" fill="#2B2B2E"/>
+<text x="898" y="115.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="10" fill="#5F6368" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">9:41</text>
+<rect x="936" y="111" width="7" height="8" rx="1" fill="#5F6368"/><rect x="946" y="110" width="12" height="10" rx="2" fill="#5F6368"/>
+<text x="925.0" y="166.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="12" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">안녕하세요</text>
+<text x="925.0" y="188.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">저는 민지예요</text>
+<rect x="895" y="206" width="60" height="26" rx="13.0" fill="#0F9D58"/>
+<text x="925.0" y="219.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">팔로우</text>
+</svg>

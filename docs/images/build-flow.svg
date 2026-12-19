@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img">
+<rect x="0" y="0" width="1000" height="360" rx="16" fill="#FFFFFF"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">내가 쓴 코드가 휴대폰 앱이 되기까지</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">안드로이드 스튜디오의 ▶ 실행 버튼 한 번에 아래 과정이 자동으로 일어나요</text>
+<rect x="30" y="100" width="190" height="70" rx="12" fill="#F3E8FA" stroke="#8E44AD" stroke-width="2"/>
+<text x="125.0" y="125.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="16" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Kotlin 코드</text>
+<text x="125.0" y="147.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">MainActivity.kt</text>
+<rect x="30" y="190" width="190" height="70" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="125.0" y="215.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="16" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">리소스</text>
+<text x="125.0" y="237.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">그림 · 글자 · 아이콘</text>
+<rect x="300" y="130" width="200" height="100" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="400.0" y="170.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="19" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Gradle 빌드</text>
+<text x="400.0" y="194.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">번역 + 포장 (컴파일)</text>
+<rect x="580" y="130" width="160" height="100" rx="12" fill="#E6F9EE" stroke="#0F9D58" stroke-width="2"/>
+<text x="660.0" y="170.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">APK</text>
+<text x="660.0" y="196.5" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">설치 파일 (.apk)</text>
+<defs><marker id="m51383562" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8E44AD"/></marker></defs>
+<path d="M220,135 L298,165" fill="none" stroke="#8E44AD" stroke-width="2.5" marker-end="url(#m51383562)"/>
+<defs><marker id="m52447538" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B26A00"/></marker></defs>
+<path d="M220,225 L298,195" fill="none" stroke="#B26A00" stroke-width="2.5" marker-end="url(#m52447538)"/>
+<defs><marker id="m9667068" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4285F4"/></marker></defs>
+<path d="M500,180 L578,180" fill="none" stroke="#4285F4" stroke-width="2.5" marker-end="url(#m9667068)"/>
+<text x="539.0" y="168.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#4285F4" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">포장 완료</text>
+<rect x="800" y="80" width="150" height="260" rx="28" fill="#2B2B2E"/>
+<rect x="810" y="94" width="130" height="232" rx="18" fill="#FBFDF8"/>
+<circle cx="875.0" cy="104" r="4" fill="#2B2B2E"/>
+<text x="828" y="105.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="10" fill="#5F6368" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">9:41</text>
+<rect x="906" y="101" width="7" height="8" rx="1" fill="#5F6368"/><rect x="916" y="100" width="12" height="10" rx="2" fill="#5F6368"/>
+<text x="875.0" y="206.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Hello</text>
+<text x="875.0" y="236.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Android!</text>
+<defs><marker id="m48303803" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M740,180 L798,180" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m48303803)"/>
+<text x="770" y="245.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">설치·실행</text>
+<text x="500" y="300.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">※ 처음 한 번은 필요한 도구를 내려받느라 몇 분 걸릴 수 있어요. 두 번째부터는 훨씬 빨라집니다.</text>
+</svg>

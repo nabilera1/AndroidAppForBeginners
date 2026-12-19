@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img">
+<rect x="0" y="0" width="1000" height="420" rx="16" fill="#F8F9FA"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">만든 앱을 세상에 내보내는 두 가지 길</text>
+<rect x="40" y="90" width="440" height="300" rx="12" fill="#FFFFFF" stroke="#4285F4" stroke-width="2.5"/>
+<text x="260" y="118.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#4285F4" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">길 ① 내 폰·친구 폰에 바로 설치</text>
+<circle cx="80" cy="165" r="14" fill="#4285F4"/>
+<text x="80" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">1</text>
+<text x="105" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">휴대폰 설정 → 개발자 옵션 켜기</text>
+<circle cx="80" cy="220" r="14" fill="#4285F4"/>
+<text x="80" y="220.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">2</text>
+<text x="105" y="220.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">USB 디버깅 켜고 케이블 연결</text>
+<circle cx="80" cy="275" r="14" fill="#4285F4"/>
+<text x="80" y="275.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">3</text>
+<text x="105" y="275.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">기기 목록에서 내 폰 선택 → ▶ 실행</text>
+<circle cx="80" cy="330" r="14" fill="#4285F4"/>
+<text x="80" y="330.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">4</text>
+<text x="105" y="330.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">또는 Build &gt; Generate APKs → 파일 전달</text>
+<rect x="520" y="90" width="440" height="300" rx="12" fill="#FFFFFF" stroke="#0F9D58" stroke-width="2.5"/>
+<text x="740" y="118.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">길 ② Google Play 스토어에 출시</text>
+<circle cx="560" cy="165" r="14" fill="#0F9D58"/>
+<text x="560" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">1</text>
+<text x="585" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Play Console 개발자 등록 (1회 등록비)</text>
+<circle cx="560" cy="220" r="14" fill="#0F9D58"/>
+<text x="560" y="220.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">2</text>
+<text x="585" y="220.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Generate Signed App Bundle (.aab)</text>
+<circle cx="560" cy="275" r="14" fill="#0F9D58"/>
+<text x="560" y="275.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">3</text>
+<text x="585" y="275.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">스토어 정보 · 스크린샷 · 개인정보처리방침</text>
+<circle cx="560" cy="330" r="14" fill="#0F9D58"/>
+<text x="560" y="330.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">4</text>
+<text x="585" y="330.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">테스트 트랙 → 검토 → 출시</text>
+</svg>

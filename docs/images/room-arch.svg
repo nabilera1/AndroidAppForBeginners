@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img">
+<rect x="0" y="0" width="1000" height="470" rx="16" fill="#F8F9FA"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Room: 앱을 껐다 켜도 남아 있는 저장소</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">앱 안의 작은 엑셀 파일(SQLite)을 Kotlin 코드로 편하게 다루게 해 줘요</text>
+<rect x="40" y="100" width="190" height="100" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="135.0" y="140.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">UI</text>
+<text x="135.0" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">TodoScreen</text>
+<defs><marker id="m99081274" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#202124"/></marker></defs>
+<path d="M232,135 L278,135" fill="none" stroke="#202124" stroke-width="2.5" marker-end="url(#m99081274)"/>
+<defs><marker id="m66735184" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M278,170 L232,170" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m66735184)"/>
+<rect x="280" y="100" width="190" height="100" rx="12" fill="#F3E8FA" stroke="#8E44AD" stroke-width="2"/>
+<text x="375.0" y="140.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ViewModel</text>
+<text x="375.0" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">TodoViewModel</text>
+<defs><marker id="m70283715" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#202124"/></marker></defs>
+<path d="M472,135 L518,135" fill="none" stroke="#202124" stroke-width="2.5" marker-end="url(#m70283715)"/>
+<defs><marker id="m40471403" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M518,170 L472,170" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m40471403)"/>
+<rect x="520" y="100" width="190" height="100" rx="12" fill="#FEF4D9" stroke="#B26A00" stroke-width="2"/>
+<text x="615.0" y="140.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">DAO</text>
+<text x="615.0" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">TodoDao @Insert @Query</text>
+<defs><marker id="m37831829" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#202124"/></marker></defs>
+<path d="M712,135 L758,135" fill="none" stroke="#202124" stroke-width="2.5" marker-end="url(#m37831829)"/>
+<defs><marker id="m68683505" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M758,170 L712,170" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m68683505)"/>
+<rect x="760" y="100" width="190" height="100" rx="12" fill="#E6F9EE" stroke="#0F9D58" stroke-width="2"/>
+<text x="855.0" y="140.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="20" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Database</text>
+<text x="855.0" y="165.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">AppDatabase (Room)</text>
+<text x="500" y="225.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">→ 저장 요청 (addTodo)                         ← Flow로 목록이 바뀔 때마다 자동 전달</text>
+<text x="500" y="265.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="16" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">todo 테이블 (Entity)</text>
+<rect x="260" y="285" width="80" height="40" rx="0" fill="#0F9D58" stroke="#DADCE0" stroke-width="1"/>
+<text x="300.0" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">id</text>
+<rect x="340" y="285" width="260" height="40" rx="0" fill="#0F9D58" stroke="#DADCE0" stroke-width="1"/>
+<text x="470.0" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">title</text>
+<rect x="600" y="285" width="140" height="40" rx="0" fill="#0F9D58" stroke="#DADCE0" stroke-width="1"/>
+<text x="670.0" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">isDone</text>
+<rect x="260" y="325" width="80" height="40" rx="0" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+<text x="300.0" y="345.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">1</text>
+<rect x="340" y="325" width="260" height="40" rx="0" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+<text x="470.0" y="345.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">수학 숙제</text>
+<rect x="600" y="325" width="140" height="40" rx="0" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+<text x="670.0" y="345.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">true</text>
+<rect x="260" y="365" width="80" height="40" rx="0" fill="#F1F3F4" stroke="#DADCE0" stroke-width="1"/>
+<text x="300.0" y="385.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">2</text>
+<rect x="340" y="365" width="260" height="40" rx="0" fill="#F1F3F4" stroke="#DADCE0" stroke-width="1"/>
+<text x="470.0" y="385.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">우유 사기</text>
+<rect x="600" y="365" width="140" height="40" rx="0" fill="#F1F3F4" stroke="#DADCE0" stroke-width="1"/>
+<text x="670.0" y="385.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">false</text>
+<rect x="260" y="405" width="80" height="40" rx="0" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+<text x="300.0" y="425.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">3</text>
+<rect x="340" y="405" width="260" height="40" rx="0" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+<text x="470.0" y="425.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">앱 만들기 공부</text>
+<rect x="600" y="405" width="140" height="40" rx="0" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1"/>
+<text x="670.0" y="425.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#202124" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">false</text>
+</svg>

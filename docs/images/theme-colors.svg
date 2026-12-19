@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img">
+<rect x="0" y="0" width="1000" height="400" rx="16" fill="#F8F9FA"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Material 3 테마: 색에 &#x27;역할&#x27; 이름을 붙여요</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">버튼마다 색을 직접 칠하지 않고 colorScheme.primary처럼 역할로 부르면, 다크 모드도 자동!</text>
+<rect x="60" y="100" width="150" height="90" rx="12" fill="#006D3B" stroke="#DADCE0" stroke-width="2"/>
+<text x="135" y="215.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">primary</text>
+<text x="135" y="240.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">주요 버튼</text>
+<rect x="240" y="100" width="150" height="90" rx="12" fill="#FFFFFF" stroke="#DADCE0" stroke-width="2"/>
+<text x="315" y="215.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">onPrimary</text>
+<text x="315" y="240.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">primary 위 글자</text>
+<rect x="420" y="100" width="150" height="90" rx="12" fill="#4F6354" stroke="#DADCE0" stroke-width="2"/>
+<text x="495" y="215.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">secondary</text>
+<text x="495" y="240.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">보조 요소</text>
+<rect x="600" y="100" width="150" height="90" rx="12" fill="#F6FBF3" stroke="#DADCE0" stroke-width="2"/>
+<text x="675" y="215.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">surface</text>
+<text x="675" y="240.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">카드 · 배경</text>
+<rect x="780" y="100" width="150" height="90" rx="12" fill="#BA1A1A" stroke="#DADCE0" stroke-width="2"/>
+<text x="855" y="215.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">error</text>
+<text x="855" y="240.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">오류 표시</text>
+<rect x="260" y="275" width="220" height="100" rx="14" fill="#F6FBF3" stroke="#DADCE0"/>
+<text x="370" y="300.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#171D19" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">라이트 모드</text>
+<rect x="310" y="320" width="120" height="36" rx="18.0" fill="#006D3B"/>
+<text x="370.0" y="338.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#F6FBF3" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">저장하기</text>
+<rect x="520" y="275" width="220" height="100" rx="14" fill="#0F1511" stroke="#DADCE0"/>
+<text x="630" y="300.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#DEE4DE" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">다크 모드</text>
+<rect x="570" y="320" width="120" height="36" rx="18.0" fill="#7ADA9C"/>
+<text x="630.0" y="338.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#0F1511" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">저장하기</text>
+</svg>

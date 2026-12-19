@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img">
+<rect x="0" y="0" width="1000" height="520" rx="16" fill="#FFFFFF"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">프로젝트 구조: 꼭 알아야 할 5곳만 기억하세요</text>
+<text x="40" y="90.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">app/</text>
+<text x="70" y="128.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">manifests/</text>
+<text x="100" y="166.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">AndroidManifest.xml</text>
+<line x1="470" y1="166" x2="500" y2="166" stroke="#B26A00" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="510" y="166.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#B26A00" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">① 앱의 신분증: 앱 이름, 아이콘, 권한(인터넷 등)</text>
+<text x="70" y="204.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">kotlin+java/com.example.myfirstapp/</text>
+<text x="100" y="242.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">MainActivity.kt</text>
+<line x1="470" y1="242" x2="500" y2="242" stroke="#8E44AD" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="510" y="242.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#8E44AD" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">② 앱이 시작되는 곳: 화면 코드를 여기에 써요</text>
+<text x="100" y="280.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">ui.theme/ (Color.kt, Theme.kt ...)</text>
+<line x1="470" y1="280" x2="500" y2="280" stroke="#4285F4" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="510" y="280.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#4285F4" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">③ 앱 전체의 색과 글꼴</text>
+<text x="70" y="318.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">res/</text>
+<text x="100" y="356.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">drawable/ mipmap/ values/</text>
+<line x1="470" y1="356" x2="500" y2="356" stroke="#0F9D58" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="510" y="356.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#0F9D58" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">④ 그림, 앱 아이콘, 글자(strings.xml)</text>
+<text x="40" y="394.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Gradle Scripts/</text>
+<text x="70" y="432.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">build.gradle.kts (Module :app)</text>
+<line x1="470" y1="432" x2="500" y2="432" stroke="#EA4335" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="510" y="432.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#EA4335" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">⑤ 라이브러리 추가 · 앱 버전 설정</text>
+<text x="70" y="470.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="15" fill="#202124" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">libs.versions.toml</text>
+<line x1="470" y1="470" x2="500" y2="470" stroke="#5F6368" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="510" y="470.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#5F6368" font-weight="bold" text-anchor="start" dominant-baseline="middle" xml:space="preserve">   라이브러리 버전 목록표</text>
+</svg>

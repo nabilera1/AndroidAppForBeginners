@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img">
+<rect x="0" y="0" width="1000" height="460" rx="16" fill="#F8F9FA"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">인터넷에서 날씨 가져오기: 주문하고 배달받기</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">앱이 서버에 &#x27;요청&#x27;을 보내면 서버는 JSON이라는 글자 상자로 &#x27;응답&#x27;해요</text>
+<rect x="40" y="100" width="200" height="90" rx="12" fill="#F3E8FA" stroke="#8E44AD" stroke-width="2"/>
+<text x="140.0" y="135.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">앱 (ViewModel)</text>
+<text x="140.0" y="157.8" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">viewModelScope.launch</text>
+<rect x="300" y="100" width="180" height="90" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="390.0" y="135.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="19" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Retrofit</text>
+<text x="390.0" y="159.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">주문서 작성 · 배달</text>
+<ellipse cx="600" cy="145" rx="70" ry="45" fill="#E3F2FD" stroke="#90CAF9" stroke-width="2"/>
+<text x="600" y="145.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#1A56C4" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">인터넷</text>
+<rect x="740" y="100" width="220" height="90" rx="12" fill="#FEF4D9" stroke="#F9AB00" stroke-width="2"/>
+<text x="850.0" y="135.2" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="17" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Open-Meteo 서버</text>
+<text x="850.0" y="157.8" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">무료 날씨 API (키 불필요)</text>
+<defs><marker id="m90892056" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#202124"/></marker></defs>
+<path d="M240,130 L298,130" fill="none" stroke="#202124" stroke-width="2.5" marker-end="url(#m90892056)"/>
+<defs><marker id="m46399845" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#202124"/></marker></defs>
+<path d="M480,130 L530,130" fill="none" stroke="#202124" stroke-width="2.5" marker-end="url(#m46399845)"/>
+<defs><marker id="m95542461" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#202124"/></marker></defs>
+<path d="M670,130 L738,130" fill="none" stroke="#202124" stroke-width="2.5" marker-end="url(#m95542461)"/>
+<text x="600" y="210.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="12" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">요청: GET /v1/forecast?latitude=37.57&amp;longitude=126.98</text>
+<defs><marker id="m4914725" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M738,165 L670,165" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m4914725)"/>
+<defs><marker id="m33415587" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M530,165 L480,165" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m33415587)"/>
+<defs><marker id="m72832402" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M298,165 L240,165" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m72832402)"/>
+<rect x="60" y="230" width="420" height="180" rx="10" fill="#263238"/>
+<text x="74" y="254.8" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">{</text>
+<text x="74" y="276.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  &quot;current&quot;: {</text>
+<text x="74" y="298.2" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#FFD54F" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    &quot;temperature_2m&quot;: 3.4,</text>
+<text x="74" y="319.9" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#FFD54F" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    &quot;wind_speed_10m&quot;: 11.2,</text>
+<text x="74" y="341.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    &quot;weather_code&quot;: 3</text>
+<text x="74" y="363.4" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  }</text>
+<text x="74" y="385.0" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">}</text>
+<text x="270" y="425.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">서버가 보내 준 JSON (글자)</text>
+<defs><marker id="m24392031" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M490,320 L560,320" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m24392031)"/>
+<text x="525" y="300.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="12" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">자동 변환</text>
+<rect x="570" y="240" width="380" height="158" rx="10" fill="#263238"/>
+<text x="584" y="264.9" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#80CBC4" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">@Serializable</text>
+<text x="584" y="286.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">data class Current(</text>
+<text x="584" y="308.2" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    @SerialName(&quot;temperature_2m&quot;)</text>
+<text x="584" y="329.9" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    val temperature: Double,</text>
+<text x="584" y="351.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    ...</text>
+<text x="584" y="373.4" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">)</text>
+<text x="760" y="425.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Kotlin 객체로 변신 → 화면에 표시</text>
+</svg>

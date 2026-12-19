@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img">
+<rect x="0" y="0" width="1000" height="470" rx="16" fill="#F8F9FA"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ViewModel: 화면과 데이터를 나누는 정리 상자</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">상태는 아래로(↓) 흐르고, 이벤트는 위로(↑) 올라가요 — 단방향 데이터 흐름</text>
+<rect x="80" y="110" width="300" height="300" rx="12" fill="#FFFFFF" stroke="#4285F4" stroke-width="2.5"/>
+<text x="230" y="135.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" fill="#4285F4" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">UI (Composable)</text>
+<text x="230" y="175.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">그리기만 담당</text>
+<rect x="120" y="210" width="220" height="50" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="230.0" y="235.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Text(문제)</text>
+<rect x="120" y="280" width="220" height="50" rx="12" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+<text x="230.0" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Button(정답 선택)</text>
+<rect x="620" y="110" width="300" height="300" rx="12" fill="#FFFFFF" stroke="#8E44AD" stroke-width="2.5"/>
+<text x="770" y="135.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" fill="#8E44AD" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">QuizViewModel</text>
+<text x="770" y="175.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">데이터와 규칙 담당</text>
+<rect x="660" y="210" width="220" height="50" rx="12" fill="#F3E8FA" stroke="#8E44AD" stroke-width="2"/>
+<text x="770.0" y="235.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">uiState (StateFlow)</text>
+<rect x="660" y="280" width="220" height="50" rx="12" fill="#F3E8FA" stroke="#8E44AD" stroke-width="2"/>
+<text x="770.0" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">fun checkAnswer()</text>
+<defs><marker id="m184518" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F9D58"/></marker></defs>
+<path d="M658,235 L342,235" fill="none" stroke="#0F9D58" stroke-width="2.5" marker-end="url(#m184518)"/>
+<text x="500.0" y="223.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#0F9D58" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">↓ 상태: 문제, 점수</text>
+<defs><marker id="m32390537" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B26A00"/></marker></defs>
+<path d="M342,305 L658,305" fill="none" stroke="#B26A00" stroke-width="2.5" marker-end="url(#m32390537)"/>
+<text x="500.0" y="323.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#B26A00" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">↑ 이벤트: 정답 선택함</text>
+<rect x="300" y="370" width="400" height="70" rx="12" fill="#E6F9EE" stroke="#0F9D58" stroke-width="2"/>
+<text x="500.0" y="394.9" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">화면을 돌려도(회전) ViewModel은 살아남아</text><text x="500.0" y="415.1" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">점수가 사라지지 않아요</text>
+</svg>

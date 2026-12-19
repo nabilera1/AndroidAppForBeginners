@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img">
+<rect x="0" y="0" width="1000" height="360" rx="16" fill="#FFFFFF"/>
+<text x="500.0" y="34.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Modifier는 위에서부터 차례로 적용돼요</text>
+<text x="500.0" y="62.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="normal" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">같은 재료라도 순서를 바꾸면 결과가 달라집니다</text>
+<rect x="40" y="90" width="400" height="158" rx="10" fill="#263238"/>
+<text x="54" y="114.8" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Text(</text>
+<text x="54" y="136.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  &quot;안녕&quot;,</text>
+<text x="54" y="158.2" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  modifier = Modifier</text>
+<text x="54" y="179.9" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#FFD54F" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    .background(Color.Yellow)</text>
+<text x="54" y="201.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#80CBC4" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    .padding(24.dp)</text>
+<text x="54" y="223.3" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">)</text>
+<rect x="540" y="90" width="400" height="158" rx="10" fill="#263238"/>
+<text x="554" y="114.8" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">Text(</text>
+<text x="554" y="136.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  &quot;안녕&quot;,</text>
+<text x="554" y="158.2" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">  modifier = Modifier</text>
+<text x="554" y="179.9" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#80CBC4" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    .padding(24.dp)</text>
+<text x="554" y="201.6" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#FFD54F" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">    .background(Color.Yellow)</text>
+<text x="554" y="223.3" font-family="'Nanum Gothic Coding', D2Coding, Consolas, 'Courier New', monospace" font-size="14" fill="#ECEFF1" font-weight="normal" text-anchor="start" dominant-baseline="middle" xml:space="preserve">)</text>
+<rect x="140" y="270" width="200" height="70" fill="#FFF176" stroke="#DADCE0"/>
+<text x="240" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">안녕</text>
+<text x="240" y="255.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">① 노란 배경 → 안쪽 여백</text>
+<rect x="640" y="270" width="200" height="70" fill="none" stroke="#DADCE0" stroke-dasharray="5 5"/>
+<rect x="712" y="294" width="56" height="22" fill="#FFF176"/>
+<text x="740" y="305.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" fill="#202124" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">안녕</text>
+<text x="740" y="255.0" font-family="NanumSquareRound, 'Nanum Gothic', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" fill="#5F6368" font-weight="bold" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">② 바깥 여백 → 글자만 노란색</text>
+</svg>

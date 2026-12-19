@@ -1,0 +1,93 @@
+site_name: 왕초보를 위한 안드로이드 스튜디오로 나만의 앱 만들기
+site_description: Kotlin과 Jetpack Compose로 설치부터 실전 앱 8개, 배포까지 따라 하는 왕초보 안드로이드 교재
+site_author: 김동균
+site_url: https://nabilera1.github.io/AndroidAppForBeginners/
+repo_url: https://github.com/nabilera1/AndroidAppForBeginners
+repo_name: nabilera1/AndroidAppForBeginners
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 김동균 · CC BY-NC-SA 4.0
+
+theme:
+  name: material
+  language: ko
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: light green
+      toggle: { icon: material/weather-night, name: 다크 모드로 }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: light green
+      toggle: { icon: material/weather-sunny, name: 라이트 모드로 }
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+  icon:
+    logo: material/android
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight: { anchor_linenums: true, line_spans: __span }
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.tasklist: { custom_checkbox: true }
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - 처음 오셨나요?: index.md
+  - 1부 준비:
+      - 01. 앱은 어떻게 만들어질까?: 01-how-apps-work.md
+      - 02. 안드로이드 스튜디오 설치하기: 02-install.md
+      - 03. 첫 앱 만들고 실행하기: 03-first-app.md
+      - 04. 프로젝트 구조 둘러보기: 04-project-structure.md
+  - 2부 기초:
+      - 05. 앱 만들기에 필요한 Kotlin: 05-kotlin-basics.md
+      - 06. Compose로 화면 그리기: 06-compose-basics.md
+      - 07. 레이아웃과 Modifier: 07-layout.md
+      - 08. [실습 1] 상태와 카운터 앱: 08-counter.md
+  - 3부 실전 앱:
+      - 09. [실습 2] 나의 명함 앱: 09-business-card.md
+      - 10. [실습 3] 팁 계산기: 10-tip-calculator.md
+      - 11. [실습 4] 여행지 목록 앱: 11-list.md
+      - 12. [실습 5] 화면 이동하기: 12-navigation.md
+      - 13. [실습 6] ViewModel로 만드는 퀴즈 앱: 13-viewmodel-quiz.md
+      - 14. [실습 7] Room으로 저장하는 할 일 앱: 14-room-todo.md
+      - 15. [실습 8] 인터넷으로 날씨 가져오기: 15-network-weather.md
+  - 4부 완성:
+      - 16. 테마와 앱 아이콘 꾸미기: 16-theme-icon.md
+      - 17. 내 폰에 설치하고 배포하기: 17-release.md
+  - 부록:
+      - A. 자주 만나는 오류 해결: a1-errors.md
+      - B. 용어 사전: a2-glossary.md
+      - C. 수업에서 활용하기(교사용): a3-teacher.md
