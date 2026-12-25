@@ -227,6 +227,8 @@ fun TipPreview() {
 ```
 
 
+[이 장의 코드 내려받기 (zip)](https://nabilera1.github.io/AndroidAppForBeginners/downloads/10-tip-calculator.zip)
+
 ## 실전 팁: 입력 오류 알려 주기
 
 ```kotlin

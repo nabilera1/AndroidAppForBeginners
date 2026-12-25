@@ -225,6 +225,8 @@ fun TipCalculatorScreen(modifier: Modifier = Modifier) {
     }
     ```
 
+[이 장의 코드 내려받기 (zip)](downloads/10-tip-calculator.zip){ .md-button }
+
 ## 실전 팁: 입력 오류 알려 주기
 
 ```kotlin

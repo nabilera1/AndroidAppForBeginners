@@ -176,6 +176,215 @@ setContent {
 
 ▶ 실행해서 아이템을 누르면 상세 화면으로, 왼쪽 위 ← 나 휴대폰의 뒤로 가기를 누르면 목록으로 돌아오면 성공!
 
+## 전체 코드
+
+`Place.kt` 는 11장 것을 그대로 써요. 11장의 `MainActivity.kt` 에 있던 `PlaceListScreen` 과 `PlaceItem` 은 `PlaceListScreen.kt` 로 옮겼어요.
+
+??? example "Routes.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="Routes.kt"
+    package com.example.places
+
+    import kotlinx.serialization.Serializable
+
+    @Serializable
+    object PlaceList                          // 값이 필요 없는 화면
+
+    @Serializable
+    data class PlaceDetail(val placeId: Int)  // id 를 받아야 하는 화면
+    ```
+
+??? example "PlaceListScreen.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="PlaceListScreen.kt"
+    package com.example.places
+
+    import androidx.compose.foundation.background
+    import androidx.compose.foundation.clickable
+    import androidx.compose.foundation.layout.*
+    import androidx.compose.foundation.lazy.LazyColumn
+    import androidx.compose.foundation.lazy.items
+    import androidx.compose.foundation.shape.RoundedCornerShape
+    import androidx.compose.material3.*
+    import androidx.compose.runtime.*
+    import androidx.compose.runtime.saveable.rememberSaveable
+    import androidx.compose.ui.Alignment
+    import androidx.compose.ui.Modifier
+    import androidx.compose.ui.draw.clip
+    import androidx.compose.ui.unit.dp
+    import androidx.compose.ui.unit.sp
+
+    @Composable
+    fun PlaceListScreen(onPlaceClick: (Int) -> Unit, modifier: Modifier = Modifier) {
+        var favorites by rememberSaveable { mutableStateOf(setOf<Int>()) }
+
+        LazyColumn(
+            modifier = modifier,
+            contentPadding = PaddingValues(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            item {
+                Text("가 볼 만한 곳", style = MaterialTheme.typography.headlineSmall)
+            }
+            items(samplePlaces, key = { it.id }) { place ->
+                PlaceItem(
+                    place = place,
+                    isFavorite = place.id in favorites,
+                    onFavoriteClick = {
+                        favorites = if (place.id in favorites) favorites - place.id else favorites + place.id
+                    },
+                    modifier = Modifier.clickable { onPlaceClick(place.id) }   // 카드를 누르면 id 를 위로 알린다
+                )
+            }
+        }
+    }
+
+    @Composable
+    fun PlaceItem(
+        place: Place,
+        isFavorite: Boolean,
+        onFavoriteClick: () -> Unit,
+        modifier: Modifier = Modifier
+    ) {
+        Card(
+            modifier = modifier.fillMaxWidth(),
+            elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+        ) {
+            Row(modifier = Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                Box(
+                    modifier = Modifier
+                        .size(56.dp)
+                        .clip(RoundedCornerShape(12.dp))
+                        .background(MaterialTheme.colorScheme.primaryContainer),
+                    contentAlignment = Alignment.Center
+                ) { Text(place.emoji, fontSize = 28.sp) }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(place.name, style = MaterialTheme.typography.titleMedium)
+                    Text("★ ${place.rating} · ${place.region}", style = MaterialTheme.typography.bodySmall)
+                }
+                IconToggleButton(checked = isFavorite, onCheckedChange = { onFavoriteClick() }) {
+                    Text(if (isFavorite) "❤️" else "🤍", fontSize = 22.sp)
+                }
+            }
+        }
+    }
+    ```
+
+??? example "PlaceDetailScreen.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="PlaceDetailScreen.kt"
+    package com.example.places
+
+    import androidx.compose.foundation.layout.*
+    import androidx.compose.material3.*
+    import androidx.compose.runtime.Composable
+    import androidx.compose.ui.Alignment
+    import androidx.compose.ui.Modifier
+    import androidx.compose.ui.res.painterResource
+    import androidx.compose.ui.unit.dp
+    import androidx.compose.ui.unit.sp
+
+    @OptIn(ExperimentalMaterial3Api::class)
+    @Composable
+    fun PlaceDetailScreen(placeId: Int, onBack: () -> Unit) {
+        val place = samplePlaces.first { it.id == placeId }
+
+        Scaffold(
+            topBar = {
+                TopAppBar(
+                    title = { Text(place.name) },
+                    navigationIcon = {
+                        IconButton(onClick = onBack) {
+                            Icon(painterResource(R.drawable.ic_arrow_back), contentDescription = "뒤로")
+                        }
+                    }
+                )
+            }
+        ) { innerPadding ->
+            Column(
+                modifier = Modifier
+                    .padding(innerPadding)
+                    .padding(24.dp)
+                    .fillMaxSize(),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Text(place.emoji, fontSize = 96.sp)
+                Text(place.name, style = MaterialTheme.typography.headlineLarge)
+                Text("${place.region} · ★ ${place.rating}", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "${place.name}에 대한 소개 글이 들어갈 자리예요. " +
+                    "실전 앱에서는 서버나 데이터베이스에서 받아 온 설명을 보여 줍니다.",
+                    style = MaterialTheme.typography.bodyLarge
+                )
+            }
+        }
+    }
+    ```
+
+??? example "PlacesApp.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="PlacesApp.kt"
+    package com.example.places
+
+    import androidx.compose.foundation.layout.padding
+    import androidx.compose.material3.Scaffold
+    import androidx.compose.runtime.Composable
+    import androidx.compose.ui.Modifier
+    import androidx.navigation.compose.NavHost
+    import androidx.navigation.compose.composable
+    import androidx.navigation.compose.rememberNavController
+    import androidx.navigation.toRoute
+
+    @Composable
+    fun PlacesApp() {
+        val navController = rememberNavController()
+
+        NavHost(navController = navController, startDestination = PlaceList) {
+            composable<PlaceList> {
+                Scaffold { innerPadding ->
+                    PlaceListScreen(
+                        onPlaceClick = { id -> navController.navigate(PlaceDetail(id)) },
+                        modifier = Modifier.padding(innerPadding)
+                    )
+                }
+            }
+            composable<PlaceDetail> { backStackEntry ->
+                val route: PlaceDetail = backStackEntry.toRoute()
+                PlaceDetailScreen(
+                    placeId = route.placeId,
+                    onBack = { navController.popBackStack() }
+                )
+            }
+        }
+    }
+    ```
+
+??? example "MainActivity.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="MainActivity.kt"
+    package com.example.places
+
+    import android.os.Bundle
+    import androidx.activity.ComponentActivity
+    import androidx.activity.compose.setContent
+    import androidx.activity.enableEdgeToEdge
+    import com.example.places.ui.theme.PlacesTheme
+
+    class MainActivity : ComponentActivity() {
+        override fun onCreate(savedInstanceState: Bundle?) {
+            super.onCreate(savedInstanceState)
+            enableEdgeToEdge()
+            setContent {
+                PlacesTheme { PlacesApp() }
+            }
+        }
+    }
+    ```
+
+[이 장의 코드 내려받기 (zip)](downloads/12-navigation.zip){ .md-button }
+
 ## 핵심 정리 그림
 
 ```mermaid

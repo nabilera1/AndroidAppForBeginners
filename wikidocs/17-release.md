@@ -104,6 +104,6 @@ Windows에서 폰이 안 보이면 제조사의 **USB 드라이버**(삼성: *Sa
 
 여기까지 왔다면 여러분은 이제 **화면 구성, 상태 관리, 화면 이동, 데이터 저장, 서버 통신, 배포**까지 앱 개발의 전 과정을 경험했어요. 다음 단계로는 이런 것들을 추천해요.
 
-- 8개 앱을 조합해 **나만의 앱** 만들기 (예: 날씨에 맞는 할 일 추천 앱)
+- 8개 앱을 조합해 **나만의 앱** 만들기 → [18. 나만의 앱 기획하기](https://nabilera1.github.io/AndroidAppForBeginners/18-my-app/)
 - 공식 무료 강좌 **Android Basics with Compose** (<https://developer.android.com/courses>)
 - 카메라(CameraX), 위치(Fused Location), 알림(Notification), 로그인(Firebase Auth) 기능 붙여 보기

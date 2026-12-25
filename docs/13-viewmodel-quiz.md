@@ -190,6 +190,195 @@ fun ResultView(score: Int, onRestart: () -> Unit, modifier: Modifier = Modifier)
     - `QuizViewModel()` 처럼 **직접 생성하면 안 돼요.** 매번 새 상자가 만들어져서 값이 사라져요. 반드시 `viewModel()` 함수로 받아 오세요.
     - `collectAsStateWithLifecycle` 이 빨갛다면 `lifecycle-runtime-compose` 라이브러리를 추가했는지 확인하세요.
 
+## 전체 코드
+
+프로젝트 이름을 `Quiz` 로 만들었을 때의 코드예요. 이름이 다르면 맨 위 `package` 줄과 `QuizTheme` 을 내 프로젝트 것으로 바꾸세요.
+
+??? example "QuizModel.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="QuizModel.kt"
+    package com.example.quiz
+
+    data class Question(
+        val text: String,
+        val options: List<String>,
+        val answerIndex: Int
+    )
+
+    val capitalQuestions = listOf(
+        Question("프랑스의 수도는?", listOf("런던", "파리", "로마", "베를린"), 1),
+        Question("일본의 수도는?", listOf("오사카", "교토", "도쿄", "삿포로"), 2),
+        Question("호주의 수도는?", listOf("시드니", "멜버른", "캔버라", "퍼스"), 2),
+        Question("캐나다의 수도는?", listOf("오타와", "토론토", "밴쿠버", "몬트리올"), 0),
+        Question("브라질의 수도는?", listOf("리우데자네이루", "상파울루", "브라질리아", "살바도르"), 2),
+    )
+
+    // 화면이 그리는 데 필요한 모든 값을 한 덩어리로
+    data class QuizUiState(
+        val index: Int = 0,           // 지금 문제 번호 (0부터)
+        val score: Int = 0,
+        val selected: Int? = null,    // 고른 보기 (아직 안 골랐으면 null)
+        val isFinished: Boolean = false
+    )
+    ```
+
+??? example "QuizViewModel.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="QuizViewModel.kt"
+    package com.example.quiz
+
+    import androidx.lifecycle.ViewModel
+    import kotlinx.coroutines.flow.MutableStateFlow
+    import kotlinx.coroutines.flow.StateFlow
+    import kotlinx.coroutines.flow.asStateFlow
+    import kotlinx.coroutines.flow.update
+
+    class QuizViewModel : ViewModel() {
+
+        val questions = capitalQuestions.shuffled()   // 매번 문제 순서 섞기
+
+        private val _uiState = MutableStateFlow(QuizUiState())
+        val uiState: StateFlow<QuizUiState> = _uiState.asStateFlow()
+
+        fun selectAnswer(optionIndex: Int) {
+            val state = _uiState.value
+            if (state.selected != null) return                       // 이미 골랐으면 무시
+            val correct = optionIndex == questions[state.index].answerIndex
+            _uiState.update {
+                it.copy(selected = optionIndex, score = if (correct) it.score + 20 else it.score)
+            }
+        }
+
+        fun next() {
+            _uiState.update {
+                if (it.index + 1 >= questions.size) it.copy(isFinished = true)
+                else it.copy(index = it.index + 1, selected = null)
+            }
+        }
+
+        fun restart() {
+            _uiState.value = QuizUiState()
+        }
+    }
+    ```
+
+??? example "QuizScreen.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="QuizScreen.kt"
+    package com.example.quiz
+
+    import androidx.compose.foundation.BorderStroke
+    import androidx.compose.foundation.layout.*
+    import androidx.compose.material3.*
+    import androidx.compose.runtime.Composable
+    import androidx.compose.runtime.getValue
+    import androidx.compose.ui.Alignment
+    import androidx.compose.ui.Modifier
+    import androidx.compose.ui.graphics.Color
+    import androidx.compose.ui.text.font.FontWeight
+    import androidx.compose.ui.unit.dp
+    import androidx.compose.ui.unit.sp
+    import androidx.lifecycle.compose.collectAsStateWithLifecycle
+    import androidx.lifecycle.viewmodel.compose.viewModel
+
+    @Composable
+    fun QuizScreen(
+        modifier: Modifier = Modifier,
+        viewModel: QuizViewModel = viewModel()          // ViewModel 받아오기
+    ) {
+        val state by viewModel.uiState.collectAsStateWithLifecycle()   // 상태 구독
+
+        if (state.isFinished) {
+            ResultView(score = state.score, onRestart = viewModel::restart, modifier = modifier)
+            return
+        }
+
+        val question = viewModel.questions[state.index]
+        Column(
+            modifier = modifier.padding(24.dp).fillMaxSize(),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Row {
+                Text("문제 ${state.index + 1} / ${viewModel.questions.size}", Modifier.weight(1f))
+                Text("점수 ${state.score}", color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+            }
+            LinearProgressIndicator(
+                progress = { (state.index + 1f) / viewModel.questions.size },
+                modifier = Modifier.fillMaxWidth()
+            )
+            Spacer(Modifier.height(24.dp))
+            Text(question.text, style = MaterialTheme.typography.headlineSmall)
+            Spacer(Modifier.height(12.dp))
+
+            question.options.forEachIndexed { i, option ->
+                val color = when {
+                    state.selected == null -> MaterialTheme.colorScheme.primary
+                    i == question.answerIndex -> Color(0xFF2E7D32)      // 정답은 초록
+                    i == state.selected -> MaterialTheme.colorScheme.error // 내가 고른 오답은 빨강
+                    else -> Color.Gray
+                }
+                OutlinedButton(
+                    onClick = { viewModel.selectAnswer(i) },              // 이벤트는 위로!
+                    modifier = Modifier.fillMaxWidth(),
+                    border = BorderStroke(2.dp, color)
+                ) { Text(option, color = color) }
+            }
+
+            if (state.selected != null) {
+                Button(onClick = viewModel::next, modifier = Modifier.align(Alignment.End)) {
+                    Text("다음 ▶")
+                }
+            }
+        }
+    }
+
+    @Composable
+    fun ResultView(score: Int, onRestart: () -> Unit, modifier: Modifier = Modifier) {
+        Column(
+            modifier = modifier.fillMaxSize(),
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Text(if (score >= 80) "🎉" else "💪", fontSize = 80.sp)
+            Text("최종 점수: $score 점", style = MaterialTheme.typography.headlineMedium)
+            Spacer(Modifier.height(16.dp))
+            Button(onClick = onRestart) { Text("다시 하기") }
+        }
+    }
+    ```
+
+??? example "MainActivity.kt 전체 (펼쳐 보기)"
+
+    ```kotlin title="MainActivity.kt"
+    package com.example.quiz
+
+    import android.os.Bundle
+    import androidx.activity.ComponentActivity
+    import androidx.activity.compose.setContent
+    import androidx.activity.enableEdgeToEdge
+    import androidx.compose.foundation.layout.fillMaxSize
+    import androidx.compose.foundation.layout.padding
+    import androidx.compose.material3.Scaffold
+    import androidx.compose.ui.Modifier
+    import com.example.quiz.ui.theme.QuizTheme
+
+    class MainActivity : ComponentActivity() {
+        override fun onCreate(savedInstanceState: Bundle?) {
+            super.onCreate(savedInstanceState)
+            enableEdgeToEdge()
+            setContent {
+                QuizTheme {
+                    Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                        QuizScreen(Modifier.padding(innerPadding))
+                    }
+                }
+            }
+        }
+    }
+    ```
+
+[이 장의 코드 내려받기 (zip)](downloads/13-viewmodel-quiz.zip){ .md-button }
+
 ## 단방향 데이터 흐름 (UDF) 정리
 
 ```mermaid

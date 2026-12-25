@@ -304,6 +304,259 @@ fun InfoItem(label: String, value: String) {
 > 공공데이터포털, OpenWeatherMap처럼 **키(비밀번호)** 가 필요한 API는 키를 코드에 직접 적어 GitHub에 올리지 마세요. `local.properties` 에 적고 `BuildConfig` 로 읽는 방법을 쓰세요.
 
 
+## 전체 코드
+
+프로젝트 이름을 `Weather` 로 만들었을 때의 코드예요. 이름이 다르면 맨 위 `package` 줄과 `WeatherTheme` 을 내 프로젝트 것으로 바꾸세요. `WeatherModels.kt`, `WeatherApi.kt` 는 `data` 패키지에 만들어요. **Manifest의 인터넷 권한(1단계)** 도 잊지 마세요.
+
+#### 📄 WeatherModels.kt 전체
+
+
+📄 `WeatherModels.kt`
+
+```kotlin
+package com.example.weather.data
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class WeatherResponse(
+    val current: CurrentWeather
+)
+
+@Serializable
+data class CurrentWeather(
+    @SerialName("temperature_2m") val temperature: Double,       // JSON 이름 → 내 이름
+    @SerialName("relative_humidity_2m") val humidity: Double,
+    @SerialName("wind_speed_10m") val windSpeed: Double,
+    @SerialName("weather_code") val weatherCode: Int
+)
+
+data class City(val name: String, val lat: Double, val lon: Double)
+
+val cities = listOf(
+    City("서울", 37.5665, 126.9780),
+    City("부산", 35.1796, 129.0756),
+    City("제주", 33.4996, 126.5312),
+)
+
+// 세계기상기구(WMO) 날씨 코드 → 글자와 그림
+fun weatherText(code: Int): Pair<String, String> = when (code) {
+    0 -> "맑음" to "☀️"
+    1, 2 -> "구름 조금" to "🌤️"
+    3 -> "흐림" to "☁️"
+    45, 48 -> "안개" to "🌫️"
+    in 51..67, in 80..82 -> "비" to "🌧️"
+    in 71..77, 85, 86 -> "눈" to "❄️"
+    in 95..99 -> "뇌우" to "⛈️"
+    else -> "알 수 없음" to "❔"
+}
+```
+
+
+#### 📄 WeatherApi.kt 전체
+
+
+📄 `WeatherApi.kt`
+
+```kotlin
+package com.example.weather.data
+
+import kotlinx.serialization.json.Json
+import okhttp3.MediaType.Companion.toMediaType
+import retrofit2.Retrofit
+import retrofit2.converter.kotlinx.serialization.asConverterFactory
+import retrofit2.http.GET
+import retrofit2.http.Query
+
+interface WeatherApi {
+    @GET("v1/forecast")
+    suspend fun getCurrent(
+        @Query("latitude") lat: Double,
+        @Query("longitude") lon: Double,
+        @Query("current") fields: String = "temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code"
+    ): WeatherResponse
+}
+
+object WeatherClient {
+    private val json = Json { ignoreUnknownKeys = true }   // 모르는 값은 무시
+
+    val api: WeatherApi = Retrofit.Builder()
+        .baseUrl("https://api.open-meteo.com/")               // 끝에 / 필수!
+        .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
+        .build()
+        .create(WeatherApi::class.java)
+}
+```
+
+
+#### 📄 WeatherViewModel.kt 전체
+
+
+📄 `WeatherViewModel.kt`
+
+```kotlin
+package com.example.weather
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.example.weather.data.City
+import com.example.weather.data.CurrentWeather
+import com.example.weather.data.WeatherClient
+import com.example.weather.data.cities
+import java.io.IOException
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import retrofit2.HttpException
+
+sealed interface WeatherUiState {
+    data object Loading : WeatherUiState
+    data class Success(val city: City, val weather: CurrentWeather) : WeatherUiState
+    data class Error(val message: String) : WeatherUiState
+}
+
+class WeatherViewModel : ViewModel() {
+    private val _uiState = MutableStateFlow<WeatherUiState>(WeatherUiState.Loading)
+    val uiState: StateFlow<WeatherUiState> = _uiState.asStateFlow()
+
+    init { load(cities.first()) }                         // 시작하자마자 서울 날씨
+
+    fun load(city: City) {
+        viewModelScope.launch {
+            _uiState.value = WeatherUiState.Loading
+            _uiState.value = try {
+                val response = WeatherClient.api.getCurrent(city.lat, city.lon)
+                WeatherUiState.Success(city, response.current)
+            } catch (e: IOException) {                    // 인터넷 끊김 등
+                WeatherUiState.Error("인터넷 연결을 확인해 주세요.")
+            } catch (e: HttpException) {                  // 서버 오류 (404, 500 ...)
+                WeatherUiState.Error("서버 오류가 났어요. (${e.code()})")
+            }
+        }
+    }
+}
+```
+
+
+#### 📄 WeatherScreen.kt 전체
+
+
+📄 `WeatherScreen.kt`
+
+```kotlin
+package com.example.weather
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.weather.data.City
+import com.example.weather.data.CurrentWeather
+import com.example.weather.data.cities
+import com.example.weather.data.weatherText
+
+@Composable
+fun WeatherScreen(modifier: Modifier = Modifier, viewModel: WeatherViewModel = viewModel()) {
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
+
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(Brush.verticalGradient(listOf(Color(0xFF4FC3F7), Color(0xFF1565C0))))
+            .safeDrawingPadding()                       // 시스템 바와 겹치지 않게
+            .padding(24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        // 도시 선택 칩
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            cities.forEach { city ->
+                AssistChip(
+                    onClick = { viewModel.load(city) },
+                    label = { Text(city.name, color = Color.White) }
+                )
+            }
+        }
+        Spacer(Modifier.weight(1f))
+
+        when (val s = state) {                           // 상태별로 다른 화면
+            WeatherUiState.Loading -> CircularProgressIndicator(color = Color.White)
+            is WeatherUiState.Error -> {
+                Text(s.message, color = Color.White)
+                Button(onClick = { viewModel.load(cities.first()) }) { Text("다시 시도") }
+            }
+            is WeatherUiState.Success -> WeatherCard(s.city, s.weather)
+        }
+
+        Spacer(Modifier.weight(1f))
+    }
+}
+
+@Composable
+fun WeatherCard(city: City, weather: CurrentWeather) {
+    val (text, emoji) = weatherText(weather.weatherCode)
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(city.name, color = Color.White, style = MaterialTheme.typography.headlineMedium)
+        Text(emoji, fontSize = 96.sp)
+        Text("${weather.temperature}°", color = Color.White, fontSize = 72.sp, fontWeight = FontWeight.Bold)
+        Text(text, color = Color.White, style = MaterialTheme.typography.titleLarge)
+        Spacer(Modifier.height(24.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(32.dp)) {
+            InfoItem("바람", "${weather.windSpeed} km/h")
+            InfoItem("습도", "${weather.humidity.toInt()}%")
+        }
+    }
+}
+
+@Composable
+fun InfoItem(label: String, value: String) {
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(label, color = Color.White.copy(alpha = 0.7f))
+        Text(value, color = Color.White, fontWeight = FontWeight.Bold)
+    }
+}
+```
+
+
+#### 📄 MainActivity.kt 전체
+
+
+📄 `MainActivity.kt`
+
+```kotlin
+package com.example.weather
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import com.example.weather.ui.theme.WeatherTheme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            WeatherTheme { WeatherScreen() }
+        }
+    }
+}
+```
+
+
+[이 장의 코드 내려받기 (zip)](https://nabilera1.github.io/AndroidAppForBeginners/downloads/15-network-weather.zip)
+
 ## 도전 과제
 
 1. 내가 사는 도시를 `cities` 에 추가해 보세요. (위도·경도는 지도 앱에서 찾을 수 있어요)

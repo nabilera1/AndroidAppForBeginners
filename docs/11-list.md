@@ -31,6 +31,8 @@
 `Place.kt` 파일을 새로 만들어요. (패키지 폴더 우클릭 ▸ **New ▸ Kotlin Class/File** ▸ *File*)
 
 ```kotlin title="Place.kt"
+package com.example.places
+
 data class Place(
     val id: Int,
     val name: String,
@@ -236,6 +238,8 @@ fun PlaceListScreen(modifier: Modifier = Modifier) {
         PlacesTheme { PlaceListScreen() }
     }
     ```
+
+[이 장의 코드 내려받기 (zip)](downloads/11-list.zip){ .md-button }
 
 ## 실전 팁: 인터넷 사진 넣기
 

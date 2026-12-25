@@ -1,0 +1,26 @@
+{% extends "main.html" %}
+{# 첫 화면. 휴대폰 속 앱은 docs/javascripts/phone.js, 색과 크기는 docs/stylesheets/extra.css #}
+{% block tabs %}
+{{ super() }}
+<section class="hero">
+  <div class="md-grid hero-in">
+    <div class="hero-text">
+      <h1>코딩이 처음이어도<br>내 폰에서 켜지는<br>앱을 만듭니다</h1>
+      <p>안드로이드 스튜디오 설치부터 앱 8개, 스토어 출시까지 따라 하는 왕초보 교재입니다. Kotlin과 Jetpack Compose로 배웁니다.</p>
+      <p class="hero-btn"><a href="{{ '01-how-apps-work/' }}">01장부터 시작하기</a><a class="line" href="{{ 'playground/' }}">설치 없이 실험해 보기</a></p>
+    </div>
+    <div class="hero-phone">
+      <div class="phone" id="phone" data-base="" data-app="">
+        <div class="phone-top" aria-hidden="true"><span>9:41</span><span>LTE</span></div>
+        <div class="phone-view"></div>
+        <button type="button" class="phone-home" aria-label="휴대폰 홈 화면으로"><i></i></button>
+      </div>
+      <p id="phone-info" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+{{ super() }}
+<script src="{{ 'javascripts/phone.js' | url }}"></script>
+{% endblock %}

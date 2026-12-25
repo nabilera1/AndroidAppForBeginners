@@ -177,4 +177,6 @@ class Counter {
 > 2. `-1` ("12a"는 숫자로 바꿀 수 없어 null → 엘비스 연산자로 -1)
 
 
+문법이 손에 익을 때까지 더 풀어 보고 싶다면 [부록 E. Kotlin 연습 문제 14](https://nabilera1.github.io/AndroidAppForBeginners/a5-kotlin-drill/)로 가세요.
+
 👉 [06. Compose로 화면 그리기](https://wikidocs.net/519901)

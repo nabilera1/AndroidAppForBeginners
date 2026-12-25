@@ -104,6 +104,11 @@ Row(Modifier.fillMaxWidth()) {
 
 검색창(넓게) + 검색 버튼(좁게) 같은 실전 화면에서 정말 자주 써요.
 
+> 💡 **눈으로 확인하기**
+>
+> [레이아웃 실험실](https://nabilera1.github.io/AndroidAppForBeginners/playground/)에서는 정렬과 Modifier 순서를 눌러서 바꾸며 결과와 코드를 함께 볼 수 있어요. 설치 없이 브라우저에서 됩니다.
+
+
 ## 실습: 프로필 한 줄 만들기
 
 메신저 친구 목록에서 흔히 보는 한 줄을 만들어 봐요.
