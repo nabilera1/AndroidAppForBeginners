@@ -31,6 +31,8 @@
 📄 `Place.kt`
 
 ```kotlin
+package com.example.places
+
 data class Place(
     val id: Int,
     val name: String,
@@ -240,6 +242,8 @@ fun PlaceListPreview() {
 }
 ```
 
+
+[이 장의 코드 내려받기 (zip)](https://nabilera1.github.io/AndroidAppForBeginners/downloads/11-list.zip)
 
 ## 실전 팁: 인터넷 사진 넣기
 

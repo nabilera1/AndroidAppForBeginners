@@ -173,6 +173,8 @@ setContent {
     }
     ```
 
+[이 장의 코드 내려받기 (zip)](downloads/08-counter.zip){ .md-button }
+
 !!! note "import 를 `*` 로 줄였어요"
     교재에서는 짧게 보이려고 `androidx.compose.foundation.layout.*` 처럼 썼어요. 직접 칠 때는 빨간 글자에 ++alt+enter++ 로 하나씩 import 해도 똑같이 동작해요.
 

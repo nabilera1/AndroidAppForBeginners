@@ -177,6 +177,8 @@ fun CounterPreview() {
 ```
 
 
+[이 장의 코드 내려받기 (zip)](https://nabilera1.github.io/AndroidAppForBeginners/downloads/08-counter.zip)
+
 > 📝 **import 를 `*` 로 줄였어요**
 >
 > 교재에서는 짧게 보이려고 `androidx.compose.foundation.layout.*` 처럼 썼어요. 직접 칠 때는 빨간 글자에 `Alt+Enter` 로 하나씩 import 해도 똑같이 동작해요.

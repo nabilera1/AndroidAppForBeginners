@@ -175,4 +175,6 @@ class Counter {
     1. `a = 3` (val 은 다시 넣을 수 없어요)
     2. `-1` ("12a"는 숫자로 바꿀 수 없어 null → 엘비스 연산자로 -1)
 
+문법이 손에 익을 때까지 더 풀어 보고 싶다면 [부록 E. Kotlin 연습 문제 14](a5-kotlin-drill.md)로 가세요.
+
 👉 [06. Compose로 화면 그리기](06-compose-basics.md)

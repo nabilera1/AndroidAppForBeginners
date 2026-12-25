@@ -27,7 +27,14 @@
 > - 사용자 계정 이름이 한글인 PC가 많아요. 프로젝트는 `C:\AndroidProjects` 같은 영어 경로에 만들도록 안내하세요.
 
 
+> 💡 **설치가 막힌 날에도 수업하기**
+>
+> [레이아웃 실험실](https://nabilera1.github.io/AndroidAppForBeginners/playground/)과 [Kotlin 연습 문제](https://nabilera1.github.io/AndroidAppForBeginners/a5-kotlin-drill/)는 브라우저만 있으면 됩니다. 3, 4차시를 먼저 하고 설치를 뒤로 미룰 수 있어요. 따라오지 못한 학생에게는 각 장의 **코드 내려받기**를 주고 다음 장부터 함께 시작하게 하세요.
+
+
 ## 프로젝트 과제 예시
+
+학생에게는 [18장의 기획 한 장](https://nabilera1.github.io/AndroidAppForBeginners/18-my-app/)을 먼저 채우게 하면 주제가 지나치게 커지는 것을 막을 수 있어요.
 
 8개 실습을 조합하면 학생이 스스로 기획한 앱을 만들 수 있어요.
 

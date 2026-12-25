@@ -8,6 +8,8 @@ python3 tools/to_wikidocs.py docs wikidocs_out [page_ids.json]
 - 코드 블록 title=...   -> 코드 위에 '파일: ...' 한 줄
 - ++ctrl+r++            -> `Ctrl+R`
 - 그림                  -> GitHub Pages 의 PNG 주소
+- 맨 위 설정(---)       -> 제거. wikidocs: false 인 원고는 만들지 않음
+- 내려받기 링크         -> GitHub Pages 주소
 - 다른 장 링크           -> page_ids.json 이 있으면 위키독스 페이지 주소
 """
 import json
@@ -83,11 +85,13 @@ def convert_lines(lines):
 
 
 def convert(text, links):
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    text = re.sub(r"^(#+ .*?) *\{[^}\n]*\}$", r"\1", text, flags=re.M)      # 제목 뒤 { #id .class }
     # 목표 상자
     text = re.sub(r'<div class="goal-box" markdown>\s*\n\*\*(.+?)\*\*\s*\n(.*?)</div>',
                   lambda m: "> 🎯 **" + m.group(1) + "**\n>\n" + "\n".join("> " + l if l.strip() else ">" for l in m.group(2).strip().splitlines()),
                   text, flags=re.S)
-    text = re.sub(r'<div class="app-gallery" markdown>\n(.*?)</div>', r"\1", text, flags=re.S)
+    text = re.sub(r'<div class="app-gallery[^"]*" markdown>\n(.*?)</div>', r"\1", text, flags=re.S)
     lines = convert_lines(text.splitlines())
     text = "\n".join(lines)
     # 코드 블록 제목·강조줄
@@ -100,7 +104,9 @@ def convert(text, links):
     # 코드 주석 마커
     text = re.sub(r"[ \t]*(//|#|<!--)[ \t]*\(\d+\)![ \t]*(-->)?", "", text)
     text = re.sub(r"\+\+([a-z0-9+]+)\+\+", keys, text)
-    text = re.sub(r"\{ *width=\"\d+\" *\}", "", text)
+    text = re.sub(r"(?<=\))\{ *[.\w][^}\n]*\}", "", text)                       # 그림·링크 뒤 { width=... .class }
+    text = re.sub(r"\]\(downloads/", "](https://nabilera1.github.io/AndroidAppForBeginners/downloads/", text)
+    text = re.sub(r"\]\(#part-\d+\)", lambda m: "](https://nabilera1.github.io/AndroidAppForBeginners/a4-parts/" + m.group(0)[2:], text)
     text = re.sub(r"\]\(images/([\w-]+)\.svg\)", lambda m: f"]({SITE}{m.group(1)}.png)", text)
 
     def link(m):
@@ -123,7 +129,10 @@ def main():
         if not name.endswith(".md"):
             continue
         with open(os.path.join(src, name), encoding="utf-8") as f:
-            out = convert(f.read(), links)
+            src_text = f.read()
+        if re.match(r"---\n(?:.*\n)*?wikidocs: false\n", src_text):
+            continue
+        out = convert(src_text, links)
         with open(os.path.join(dst, name), "w", encoding="utf-8") as f:
             f.write(out)
         print("wrote", name, len(out))

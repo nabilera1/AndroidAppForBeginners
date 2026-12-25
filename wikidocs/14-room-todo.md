@@ -247,6 +247,252 @@ fun TodoItem(todo: Todo, onToggle: () -> Unit, onDelete: () -> Unit, modifier: M
 > 앱 실행 중 아래쪽 **App Inspection ▸ Database Inspector** 를 열면 `todo` 표를 엑셀처럼 볼 수 있어요. 직접 SQL을 실행해 볼 수도 있어요.
 
 
+## 전체 코드
+
+프로젝트 이름을 `Todo` 로 만들었을 때의 코드예요. 이름이 다르면 맨 위 `package` 줄과 `TodoTheme` 을 내 프로젝트 것으로 바꾸세요. `Todo.kt`, `TodoDao.kt`, `AppDatabase.kt` 는 `data` 패키지에 만들어요.
+
+#### 📄 Todo.kt 전체
+
+
+📄 `Todo.kt`
+
+```kotlin
+package com.example.todo.data
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "todo")
+data class Todo(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,   // 번호는 자동으로 1, 2, 3...
+    val title: String,
+    val isDone: Boolean = false
+)
+```
+
+
+#### 📄 TodoDao.kt 전체
+
+
+📄 `TodoDao.kt`
+
+```kotlin
+package com.example.todo.data
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.Query
+import androidx.room.Update
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface TodoDao {
+    @Query("SELECT * FROM todo ORDER BY isDone ASC, id DESC")  // 안 한 일 먼저, 최신 순
+    fun getAll(): Flow<List<Todo>>
+
+    @Insert
+    suspend fun insert(todo: Todo)
+
+    @Update
+    suspend fun update(todo: Todo)
+
+    @Delete
+    suspend fun delete(todo: Todo)
+}
+```
+
+
+#### 📄 AppDatabase.kt 전체
+
+
+📄 `AppDatabase.kt`
+
+```kotlin
+package com.example.todo.data
+
+import android.content.Context
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
+
+@Database(entities = [Todo::class], version = 1)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun todoDao(): TodoDao
+
+    companion object {
+        @Volatile private var INSTANCE: AppDatabase? = null
+
+        // 앱 전체에서 데이터베이스를 딱 하나만 만들어 같이 쓰기 (싱글턴)
+        fun get(context: Context): AppDatabase =
+            INSTANCE ?: synchronized(this) {
+                Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "todo.db")
+                    .build()
+                    .also { INSTANCE = it }
+            }
+    }
+}
+```
+
+
+#### 📄 TodoViewModel.kt 전체
+
+
+📄 `TodoViewModel.kt`
+
+```kotlin
+package com.example.todo
+
+import android.app.Application
+import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.viewModelScope
+import com.example.todo.data.AppDatabase
+import com.example.todo.data.Todo
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+class TodoViewModel(application: Application) : AndroidViewModel(application) {
+
+    private val dao = AppDatabase.get(application).todoDao()
+
+    // DB의 Flow → 화면이 구독할 StateFlow 로 변환
+    val todos: StateFlow<List<Todo>> = dao.getAll()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+
+    fun add(title: String) {
+        if (title.isBlank()) return
+        viewModelScope.launch { dao.insert(Todo(title = title.trim())) }
+    }
+
+    fun toggle(todo: Todo) {
+        viewModelScope.launch { dao.update(todo.copy(isDone = !todo.isDone)) }
+    }
+
+    fun delete(todo: Todo) {
+        viewModelScope.launch { dao.delete(todo) }
+    }
+}
+```
+
+
+#### 📄 TodoScreen.kt 전체
+
+
+📄 `TodoScreen.kt`
+
+```kotlin
+package com.example.todo
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.todo.data.Todo
+
+@Composable
+fun TodoScreen(modifier: Modifier = Modifier, viewModel: TodoViewModel = viewModel()) {
+    val todos by viewModel.todos.collectAsStateWithLifecycle()
+    var input by rememberSaveable { mutableStateOf("") }
+
+    Column(modifier.padding(16.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            OutlinedTextField(
+                value = input,
+                onValueChange = { input = it },
+                placeholder = { Text("새 할 일 입력") },
+                singleLine = true,
+                modifier = Modifier.weight(1f)
+            )
+            Spacer(Modifier.width(8.dp))
+            FilledIconButton(onClick = { viewModel.add(input); input = "" }) {
+                Text("+", fontSize = 22.sp)
+            }
+        }
+        Spacer(Modifier.height(16.dp))
+
+        if (todos.isEmpty()) {
+            Text("할 일이 없어요. 위에서 추가해 보세요! ✨", color = Color.Gray)
+        }
+
+        LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            items(todos, key = { it.id }) { todo ->
+                TodoItem(
+                    todo = todo,
+                    onToggle = { viewModel.toggle(todo) },
+                    onDelete = { viewModel.delete(todo) },
+                    modifier = Modifier.animateItem()        // 추가·삭제 시 부드러운 애니메이션
+                )
+            }
+        }
+    }
+}
+
+@Composable
+fun TodoItem(todo: Todo, onToggle: () -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
+    Card(modifier.fillMaxWidth()) {
+        Row(Modifier.padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            Checkbox(checked = todo.isDone, onCheckedChange = { onToggle() })
+            Text(
+                text = todo.title,
+                modifier = Modifier.weight(1f),
+                color = if (todo.isDone) Color.Gray else Color.Unspecified,
+                textDecoration = if (todo.isDone) TextDecoration.LineThrough else null
+            )
+            IconButton(onClick = onDelete) { Text("🗑️") }
+        }
+    }
+}
+```
+
+
+#### 📄 MainActivity.kt 전체
+
+
+📄 `MainActivity.kt`
+
+```kotlin
+package com.example.todo
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Scaffold
+import androidx.compose.ui.Modifier
+import com.example.todo.ui.theme.TodoTheme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            TodoTheme {
+                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    TodoScreen(Modifier.padding(innerPadding))
+                }
+            }
+        }
+    }
+}
+```
+
+
+[이 장의 코드 내려받기 (zip)](https://nabilera1.github.io/AndroidAppForBeginners/downloads/14-room-todo.zip)
+
 ## 데이터가 흐르는 길
 
 ```mermaid

@@ -3,27 +3,30 @@ site_description: Kotlin과 Jetpack Compose로 설치부터 실전 앱 8개, 배
 site_author: 김동균
 site_url: https://nabilera1.github.io/AndroidAppForBeginners/
 repo_url: https://github.com/nabilera1/AndroidAppForBeginners
-repo_name: nabilera1/AndroidAppForBeginners
+repo_name: 깃허브 저장소
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; 2026 김동균 · CC BY-NC-SA 4.0
+copyright: >-
+  저자 연락처<br>
+  김동균(nabilera1@naver.com)<br>
+  웹사이트 : <a href="https://teacher.wikidocs.net/">teacher.wikidocs.net</a><br>
+  블로그 : <a href="https://blog.naver.com/nabilera1">blog.naver.com/nabilera1</a>
 
 theme:
   name: material
   language: ko
+  custom_dir: overrides
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: green
-      accent: light green
+      primary: custom
+      accent: custom
       toggle: { icon: material/weather-night, name: 다크 모드로 }
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: green
-      accent: light green
+      primary: custom
+      accent: custom
       toggle: { icon: material/weather-sunny, name: 라이트 모드로 }
-  font:
-    text: Noto Sans KR
-    code: JetBrains Mono
+  font: false          # 글꼴은 stylesheets/extra.css 에서 정한다
   icon:
     logo: material/android
     repo: fontawesome/brands/github
@@ -38,6 +41,9 @@ theme:
     - content.code.copy
     - content.code.annotate
     - content.tabs.link
+
+hooks:
+  - tools/site_hooks.py   # 장마다 코드 내려받기 파일(zip)을 만든다
 
 extra_css:
   - stylesheets/extra.css
@@ -75,6 +81,7 @@ nav:
       - 05. 앱 만들기에 필요한 Kotlin: 05-kotlin-basics.md
       - 06. Compose로 화면 그리기: 06-compose-basics.md
       - 07. 레이아웃과 Modifier: 07-layout.md
+      - 레이아웃 실험실: playground.md
       - 08. [실습 1] 상태와 카운터 앱: 08-counter.md
   - 3부 실전 앱:
       - 09. [실습 2] 나의 명함 앱: 09-business-card.md
@@ -87,7 +94,10 @@ nav:
   - 4부 완성:
       - 16. 테마와 앱 아이콘 꾸미기: 16-theme-icon.md
       - 17. 내 폰에 설치하고 배포하기: 17-release.md
+      - 18. 나만의 앱 기획하기: 18-my-app.md
   - 부록:
       - A. 자주 만나는 오류 해결: a1-errors.md
       - B. 용어 사전: a2-glossary.md
       - C. 수업에서 활용하기(교사용): a3-teacher.md
+      - D. 화면 부품 모음 12: a4-parts.md
+      - E. Kotlin 연습 문제 14: a5-kotlin-drill.md

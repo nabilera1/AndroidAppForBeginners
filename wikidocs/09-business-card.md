@@ -221,6 +221,8 @@ fun BusinessCardPreview() {
 ```
 
 
+[이 장의 코드 내려받기 (zip)](https://nabilera1.github.io/AndroidAppForBeginners/downloads/09-business-card.zip)
+
 ## 실전 팁: 글자는 strings.xml 로
 
 실제 출시하는 앱에서는 화면 글자를 코드에 직접 쓰지 않고 `res/values/strings.xml` 에 모아요. 그래야 **영어·일본어 번역**을 쉽게 추가할 수 있어요.
